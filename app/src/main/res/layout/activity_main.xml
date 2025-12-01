@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FAFAFA">
+
+    <!-- Judul -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0D47A1"
+        android:text="Kalkulator"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:padding="16dp"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"
+        android:elevation="4dp"/>
+
+    <!-- Input Bilangan 1 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bilangan 1"
+        android:textSize="18sp"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/bilangan1"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:padding="10dp"
+        android:textSize="20sp"
+        android:inputType="number"
+        android:textColor="#000000"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Input Bilangan 2 -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bilangan 2"
+        android:textSize="18sp"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/bilangan2"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:padding="10dp"
+        android:textSize="20sp"
+        android:inputType="number"
+        android:textColor="#000000"
+        android:layout_marginBottom="25dp"/>
+
+    <!-- Row 1: Tambah & Kurang -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:text="+"
+            android:textSize="40sp"
+            android:onClick="Tambah"
+            android:textColor="#FFFFFF"
+            android:background="#42A5F5"
+            android:layout_marginRight="10dp"/>
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:text="-"
+            android:textSize="40sp"
+            android:onClick="Kurang"
+            android:textColor="#FFFFFF"
+            android:background="#EF5350"
+            android:layout_marginLeft="10dp"/>
+    </LinearLayout>
+
+    <!-- Row 2: Kali & Bagi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:text="×"
+            android:textSize="40sp"
+            android:onClick="Kali"
+            android:textColor="#FFFFFF"
+            android:background="#66BB6A"
+            android:layout_marginRight="10dp"/>
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="80dp"
+            android:layout_weight="1"
+            android:text="÷"
+            android:textSize="40sp"
+            android:onClick="Bagi"
+            android:textColor="#FFFFFF"
+            android:background="#AB47BC"
+            android:layout_marginLeft="10dp"/>
+    </LinearLayout>
+
+</LinearLayout>
